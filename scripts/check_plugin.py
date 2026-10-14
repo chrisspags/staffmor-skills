@@ -60,7 +60,7 @@ for i, entry in enumerate(mk.get('plugins') or [{}]):
         if not ui.get(k) or len(ui[k]) > n: err(f'{tag}: interface.{k} missing or over {n}')
     if ui.get('category') not in CATEGORIES: err(f'{tag}: interface.category not allowed')
     if not ui.get('capabilities'): err(f'{tag}: interface.capabilities required')
-    for k in ('websiteURL', 'privacyPolicyURL', 'termsOfServiceURL'):
+    for k in ('websiteURL', 'supportURL', 'privacyPolicyURL', 'termsOfServiceURL'):   # supportURL: portal finding 10/14 "Support URL is required."
         if not str(ui.get(k, '')).startswith('https://'): err(f'{tag}: interface.{k} must be https')
     if 'screenshots' in ui: err(f'{tag}: interface.screenshots must be absent in a skills-only upload (screenshot_configuration_excluded)')
     if len(pj.get('description', '')) > 1024: err(f'{tag}: description over 1024 (plugin_description_too_long)')
