@@ -1,6 +1,6 @@
 {
- "catalogVersion": "1.0.4-dzhng-methods-source",
- "count": 91,
+ "catalogVersion": "1.0.6-free-skills-directory-source",
+ "count": 142,
  "rule": "catalog entries with dispatchEligible true; held entries are never copied",
  "entries": [
   {
@@ -68,6 +68,14 @@
    "guideSha256": "e5cc187bc3117abb7208759f26e111476983ec3809cb34079b4d85af1e4dfeda"
   },
   {
+   "publicId": "skill_4418a250914b407c",
+   "key": "parthjadhav/app-store-screenshots",
+   "name": "App Store Screenshots",
+   "slug": "app-store-screenshots",
+   "origin": "upstream-mit-curated-method",
+   "guideSha256": "9719cb4ad4278c968f7ae26f90b208cff5cc912b4d0c99134662a359770bf511"
+  },
+  {
    "publicId": "skill_35a8adf4faafd619",
    "key": "staffmor.customer45.astrology-and-reflection-guide",
    "name": "Astrology and Reflection Guide",
@@ -84,12 +92,244 @@
    "guideSha256": "b6fd482953619cb0923303f728534a151dd39cf7b471c0c001daf27a56fb24cf"
   },
   {
+   "publicId": "skill_cd69f3871d634db5",
+   "key": "el4cteo/blender-addon-development",
+   "name": "Blender Add-on Development",
+   "slug": "blender-add-on-development",
+   "origin": "upstream-mit-curated-method",
+   "guideSha256": "5aa282f76aeed8bc8adc791d48b297820b337a32d313476256768e6558554fa5"
+  },
+  {
+   "publicId": "skill_d51e3c374cde1621",
+   "key": "el4cteo/blender-animation",
+   "name": "Blender Animation",
+   "slug": "blender-animation",
+   "origin": "upstream-mit-curated-method",
+   "guideSha256": "06330e28affafc4dfc1e17df212503790e9749e36f0ad7d093523aed6f22dd8b"
+  },
+  {
+   "publicId": "skill_177697f8b02fcf37",
+   "key": "el4cteo/blender-asset-qa",
+   "name": "Blender Asset QA",
+   "slug": "blender-asset-qa",
+   "origin": "upstream-mit-curated-method",
+   "guideSha256": "27668b300507c349b423ef606555b47989299d56829e7e1dee9ee081dff17b40"
+  },
+  {
+   "publicId": "skill_802426ddf1a2731a",
+   "key": "el4cteo/blender-character-rigging",
+   "name": "Blender Character Rigging",
+   "slug": "blender-character-rigging",
+   "origin": "upstream-mit-curated-method",
+   "guideSha256": "0c4e5359358a91324889fbc738824b5a2d202652b77acb9648f2638a852595e0"
+  },
+  {
+   "publicId": "skill_6e0011aa41bed510",
+   "key": "el4cteo/blender-clothing",
+   "name": "Blender Clothing",
+   "slug": "blender-clothing",
+   "origin": "upstream-mit-curated-method",
+   "guideSha256": "805d69a2da47dc1571af97b5121bd03fbda86f5ee4cbb5eea33d2e372f190111"
+  },
+  {
+   "publicId": "skill_80d6fcdb03904d39",
+   "key": "el4cteo/blender-core",
+   "name": "Blender Core",
+   "slug": "blender-core",
+   "origin": "upstream-mit-curated-method",
+   "guideSha256": "3110d06a575dbe5b7eb4938de8d01975eb4fbaffcfd2e2165462be662e34d133"
+  },
+  {
+   "publicId": "skill_ad89e45267b6fa82",
+   "key": "el4cteo/blender-environment-kits",
+   "name": "Blender Environment Kits",
+   "slug": "blender-environment-kits",
+   "origin": "upstream-mit-curated-method",
+   "guideSha256": "d22f605ceea04e10dbb66fc62e7f0860c1b2ac5bd73c91d855f76c7a002873cf"
+  },
+  {
+   "publicId": "skill_da37be93ae5d23ac",
+   "key": "el4cteo/blender-export-pipelines",
+   "name": "Blender Export Pipelines",
+   "slug": "blender-export-pipelines",
+   "origin": "upstream-mit-curated-method",
+   "guideSha256": "be2866dd9df07806ab0ceaf96c2c3b37e48a14a4649ceb7a2f050f9b7f5d116a"
+  },
+  {
+   "publicId": "skill_23be8a5e63d64082",
+   "key": "el4cteo/blender-facial-shapekeys",
+   "name": "Blender Facial Shapekeys",
+   "slug": "blender-facial-shapekeys",
+   "origin": "upstream-mit-curated-method",
+   "guideSha256": "22b3217b2609ba1dd2f55ce81f4305660b2feec251a913cec6445af792f47928"
+  },
+  {
+   "publicId": "skill_f5fdc3fda3d44784",
+   "key": "el4cteo/blender-game-optimization",
+   "name": "Blender Game Optimization",
+   "slug": "blender-game-optimization",
+   "origin": "upstream-mit-curated-method",
+   "guideSha256": "791069659edb75d206e67b8197a9c38b22e9a66f7be661a77c99e4466831b873"
+  },
+  {
+   "publicId": "skill_09706708ba3e9aa7",
+   "key": "el4cteo/blender-geometry-nodes",
+   "name": "Blender Geometry Nodes",
+   "slug": "blender-geometry-nodes",
+   "origin": "upstream-mit-curated-method",
+   "guideSha256": "35c64b76d39bf2e8a0a6c66b966346247d803636c8c3d1fde17799f712ebb929"
+  },
+  {
+   "publicId": "skill_6dd251a74b8fbe0e",
+   "key": "el4cteo/blender-hair-grooming",
+   "name": "Blender Hair Grooming",
+   "slug": "blender-hair-grooming",
+   "origin": "upstream-mit-curated-method",
+   "guideSha256": "9fc84fecfad492954f17882b8af95f2f3b059b6b7166336c6262af5d8b694911"
+  },
+  {
+   "publicId": "skill_b7464f38a985146e",
+   "key": "el4cteo/blender-hardsurface-modeling",
+   "name": "Blender Hardsurface Modeling",
+   "slug": "blender-hardsurface-modeling",
+   "origin": "upstream-mit-curated-method",
+   "guideSha256": "ed50bf81e2c159bb565065c21adc188a5a9d01d5ca233159deec3295e947409c"
+  },
+  {
+   "publicId": "skill_f0bb8b3ed5cf51e3",
+   "key": "el4cteo/blender-lighting-lookdev",
+   "name": "Blender Lighting Lookdev",
+   "slug": "blender-lighting-lookdev",
+   "origin": "upstream-mit-curated-method",
+   "guideSha256": "8da61389194cae326690a18fc63c83d6178263ec7098e6ce09f567941f962d60"
+  },
+  {
+   "publicId": "skill_023e13fabc75df06",
+   "key": "el4cteo/blender-pbr-materials",
+   "name": "Blender PBR Materials",
+   "slug": "blender-pbr-materials",
+   "origin": "upstream-mit-curated-method",
+   "guideSha256": "f225e22304cd6c8a77ad47089e8f6ffa4f1b258ea0365895185df5c79ecd1b98"
+  },
+  {
+   "publicId": "skill_dc7edd43f6125365",
+   "key": "el4cteo/blender-pipeline-automation",
+   "name": "Blender Pipeline Automation",
+   "slug": "blender-pipeline-automation",
+   "origin": "upstream-mit-curated-method",
+   "guideSha256": "68248136059edf3fb6077d16f09d797713920b9f8c6d54f8c46a4dab005743ab"
+  },
+  {
+   "publicId": "skill_895870e1ff8a32af",
+   "key": "el4cteo/blender-rendering",
+   "name": "Blender Rendering",
+   "slug": "blender-rendering",
+   "origin": "upstream-mit-curated-method",
+   "guideSha256": "10df4887ffefdef309c51994cc6d2e99232ccbf37234df547f9596a0a6014960"
+  },
+  {
+   "publicId": "skill_53942fb227f91d3b",
+   "key": "el4cteo/blender-retopology-uv",
+   "name": "Blender Retopology UV",
+   "slug": "blender-retopology-uv",
+   "origin": "upstream-mit-curated-method",
+   "guideSha256": "604faae789bae2512f9e49ad9625a1bac46b9b79db6c989f0653c23ae94941b5"
+  },
+  {
+   "publicId": "skill_61233d9740dfb8b1",
+   "key": "el4cteo/blender-scene-setup",
+   "name": "Blender Scene Setup",
+   "slug": "blender-scene-setup",
+   "origin": "upstream-mit-curated-method",
+   "guideSha256": "3656ab39819994027da0da74e45ba7129903051000f3dc4381ba951d8f829a22"
+  },
+  {
+   "publicId": "skill_cf0a258ca8971cfc",
+   "key": "el4cteo/blender-sculpting",
+   "name": "Blender Sculpting",
+   "slug": "blender-sculpting",
+   "origin": "upstream-mit-curated-method",
+   "guideSha256": "1fe2acb4394aacdfe5bffed099544891846351d3a26ea516235b1683223646d7"
+  },
+  {
+   "publicId": "skill_f85c499a47f2505d",
+   "key": "el4cteo/blender-simulation",
+   "name": "Blender Simulation",
+   "slug": "blender-simulation",
+   "origin": "upstream-mit-curated-method",
+   "guideSha256": "356190ece79a28fc3f0ea00cd29aff810090138ce03461111341badab0b545c2"
+  },
+  {
+   "publicId": "skill_64e6b39331a6c6dc",
+   "key": "el4cteo/blender-stylized-npr",
+   "name": "Blender Stylized NPR",
+   "slug": "blender-stylized-npr",
+   "origin": "upstream-mit-curated-method",
+   "guideSha256": "bd1a3483ca23d8bc7a64613ef675fabfe33159c125f3cf4836564821452cc948"
+  },
+  {
+   "publicId": "skill_98fd69f613aaf978",
+   "key": "el4cteo/blender-texture-baking",
+   "name": "Blender Texture Baking",
+   "slug": "blender-texture-baking",
+   "origin": "upstream-mit-curated-method",
+   "guideSha256": "045751e18124d91d0a3b2024c184d8f0553ca0cbb45109335ba574ec0951de82"
+  },
+  {
+   "publicId": "skill_5e1424c515d1eeff",
+   "key": "el4cteo/blender-texturing",
+   "name": "Blender Texturing",
+   "slug": "blender-texturing",
+   "origin": "upstream-mit-curated-method",
+   "guideSha256": "1d9c72b4f1b3ae2b81f27afd96a2c29e8232fc162fe999eb4d2b7bc53b644c1e"
+  },
+  {
+   "publicId": "skill_9c99107d9ee58736",
+   "key": "el4cteo/blender-time-of-day",
+   "name": "Blender Time Of Day",
+   "slug": "blender-time-of-day",
+   "origin": "upstream-mit-curated-method",
+   "guideSha256": "bbd77c7974052a063bdc4b34c1fee6f2b7268ec99e4d74be7ceac47bac7a2fbc"
+  },
+  {
+   "publicId": "skill_5c2e24872e54b3dc",
+   "key": "el4cteo/blender-video-editing",
+   "name": "Blender Video Editing",
+   "slug": "blender-video-editing",
+   "origin": "upstream-mit-curated-method",
+   "guideSha256": "2acab0d49ea68d059f450ef7433ed8dd19fea8d20402710496c48c45f8f6d42a"
+  },
+  {
+   "publicId": "skill_0e9d5243087a1e3e",
+   "key": "el4cteo/blender-weather-fx",
+   "name": "Blender Weather Fx",
+   "slug": "blender-weather-fx",
+   "origin": "upstream-mit-curated-method",
+   "guideSha256": "648d647d56bc3f7903100036e4411cc59db953353874e971f26fbaff8f74c373"
+  },
+  {
+   "publicId": "skill_0da923fb0d18fab7",
+   "key": "el4cteo/blender-workflow-recipes",
+   "name": "Blender Workflow Recipes",
+   "slug": "blender-workflow-recipes",
+   "origin": "upstream-mit-curated-method",
+   "guideSha256": "e0e685c06559c772f80c4ae87e2b3f387fd09435787bf4a913b74ff15a84f215"
+  },
+  {
    "publicId": "skill_bfa00d52b052ab3f",
    "key": "dzhng/auto-research",
    "name": "Bounded Auto Research",
    "slug": "bounded-auto-research",
    "origin": "upstream-mit-curated-method",
    "guideSha256": "0d2d7eaf8f69f89b24c205ad5566b7909e46942c697c0b1477aeb9f40d2e88af"
+  },
+  {
+   "publicId": "skill_ce7bc455ff97bc10",
+   "key": "emilkowalski/break-ui",
+   "name": "Break Ui",
+   "slug": "break-ui",
+   "origin": "upstream-mit-curated-method",
+   "guideSha256": "eda9b2a9c093ef63ab2b9e62c35d704a7ddcb774e829ccbd6dfe1e38f1fe1553"
   },
   {
    "publicId": "skill_874cc137522c1a2a",
@@ -154,6 +394,14 @@
    "slug": "cooking-and-nutrition-partner",
    "origin": "staffmor-first-party-reviewed-role",
    "guideSha256": "7d88d01516ae8f9e5caed8bb3d98f51659ec5145b52e58edcbf982f46048bfa1"
+  },
+  {
+   "publicId": "skill_f145b31ac1730fd7",
+   "key": "staffmor/create-toolset",
+   "name": "Create Toolset",
+   "slug": "create-toolset",
+   "origin": "owner-supplied-source",
+   "guideSha256": "01fdf8ea2e28b4058032055659c0912ed555635d3617c898f38f875983da9ca0"
   },
   {
    "publicId": "skill_c8e8cd77d95042f5",
@@ -250,6 +498,14 @@
    "slug": "dr-vale-sports-betting-analyst",
    "origin": "first-party",
    "guideSha256": "d6007947faf4e9f7b341ac83ac11a044fe62c54f79a29bd0adcb7a7da2eaa3d5"
+  },
+  {
+   "publicId": "skill_5abcb91106f08359",
+   "key": "achimala/dream-loop",
+   "name": "Dream Loop",
+   "slug": "dream-loop",
+   "origin": "upstream-mit-curated-method",
+   "guideSha256": "ba2c232ea385f62fc11a9e50e1b2ec03c9cccdcfc309fe95afddfbdb6a205d37"
   },
   {
    "publicId": "skill_51a6d3a804250bbe",
@@ -356,6 +612,22 @@
    "guideSha256": "c25a295c6c91ac9bdbee41357b207fcd0831d67f8646b8dfcdbc41640387ef2d"
   },
   {
+   "publicId": "skill_5a8050af27ae2037",
+   "key": "emilkowalski/html-demo",
+   "name": "Html Demo",
+   "slug": "html-demo",
+   "origin": "upstream-mit-curated-method",
+   "guideSha256": "6194dab1485e66b6ee9df66a1f982862be0b7006029d3a2a68e3e8b6546b4025"
+  },
+  {
+   "publicId": "skill_af6212b982192f3d",
+   "key": "emilkowalski/html-reel",
+   "name": "Html Reel",
+   "slug": "html-reel",
+   "origin": "upstream-mit-curated-method",
+   "guideSha256": "cd2aaf6094b5cb9acf8ac5eaf4b5580ce44a5af43583059efa6e881cd1172460"
+  },
+  {
    "publicId": "skill_7940dc291834f779",
    "key": "staffmor.customer45.knowledge-organizer",
    "name": "Knowledge Organizer",
@@ -370,6 +642,14 @@
    "slug": "korean-business-navigator",
    "origin": "acquired",
    "guideSha256": "6415307adb046bc3d9d53cd8044227cab7b545e846a6f9c021126f33d0ae8f87"
+  },
+  {
+   "publicId": "skill_01ecaf6bb9a4be4d",
+   "key": "emilkowalski/learn-taste",
+   "name": "Learn Taste",
+   "slug": "learn-taste",
+   "origin": "upstream-mit-curated-method",
+   "guideSha256": "66faee0b486fee258974f8c320a11068a27e59c1017243fb3b58ec87b9b5429c"
   },
   {
    "publicId": "skill_5a42ff455ba295d9",
@@ -404,6 +684,14 @@
    "guideSha256": "9365510d3fa81d4645406676bbc5e74b775255339513225936a461eacfd834ed"
   },
   {
+   "publicId": "skill_8cd56942eda7ab4b",
+   "key": "emilkowalski/mobile-native",
+   "name": "Mobile Native",
+   "slug": "mobile-native",
+   "origin": "upstream-mit-curated-method",
+   "guideSha256": "f375b1389fb5714aea5940f1c3df775576907cd0e6a10dfded11852dc32d96c5"
+  },
+  {
    "publicId": "skill_fe1808779f9d1a59",
    "key": "agency-specialized/model-qa-specialist-fe180877",
    "name": "Model QA Specialist",
@@ -426,6 +714,14 @@
    "slug": "motion-design-engineer",
    "origin": "first-party",
    "guideSha256": "eff17b5309e65e3601684606ae343e79f57d64df8704355193ff2c3d3c9bc828"
+  },
+  {
+   "publicId": "skill_67015054ff68bf1f",
+   "key": "staffmor/motion-director",
+   "name": "Motion Director",
+   "slug": "motion-director",
+   "origin": "owner-supplied-source",
+   "guideSha256": "dd8719de5b824af561dccca163df713b78e889c85d9189e84e0ce77a2c60b9dd"
   },
   {
    "publicId": "skill_0b0ed1beb433bd64",
@@ -556,6 +852,14 @@
    "guideSha256": "9c2224b724964dce798b8d5caf0045e10cf184400c6a69ceb35d115655be0746"
   },
   {
+   "publicId": "skill_62bfedcecc7aeaf9",
+   "key": "emilkowalski/review-animations",
+   "name": "Review Animations",
+   "slug": "review-animations",
+   "origin": "upstream-mit-curated-method",
+   "guideSha256": "664d03f5eb26e27970507f3fcfb5b484f422730447940a07e485932dc2413ca3"
+  },
+  {
    "publicId": "skill_e5314468ddc1eb44",
    "key": "staffmor.customer45.sales-and-customer-growth-partner",
    "name": "Sales and Customer Growth Partner",
@@ -628,12 +932,92 @@
    "guideSha256": "16ed46f521c174eb5967e54ceedba122290d62792b829ecf659480afad7f2310"
   },
   {
+   "publicId": "skill_cde8cdf7b18624cb",
+   "key": "emilkowalski/stitched-full-page-capture",
+   "name": "Stitched Full Page Capture",
+   "slug": "stitched-full-page-capture",
+   "origin": "upstream-mit-curated-method",
+   "guideSha256": "57d2e8fbadfa0ac858bbbe3bdebcc8fab162ad12bf7c78cc8f03ad14d0ffe840"
+  },
+  {
    "publicId": "skill_10859037a5647bd1",
    "key": "agency-specialized/supply-chain-strategist-10859037",
    "name": "Supply Chain Strategist",
    "slug": "supply-chain-strategist",
    "origin": "acquired",
    "guideSha256": "eb52fbdec5e8f7d7d7e86d05cec3206c3fff985fe6a20f0f73f6731f3e84ae00"
+  },
+  {
+   "publicId": "skill_0fb36d143c577650",
+   "key": "staffmor/team-auto-research",
+   "name": "Team auto Research",
+   "slug": "team-auto-research",
+   "origin": "owner-supplied-source",
+   "guideSha256": "3bb496e4d2872c07c02dce18e40dffc635cd8f0aec27b780fc13b352f9adef82"
+  },
+  {
+   "publicId": "skill_e8386481745e0539",
+   "key": "staffmor/team-compare-screenshots",
+   "name": "Team compare Screenshots",
+   "slug": "team-compare-screenshots",
+   "origin": "owner-supplied-source",
+   "guideSha256": "c9d34afb7a09d08ddb8e0eb1d24eefaac1dab1746a4d8b07a753e28f0f9f2726"
+  },
+  {
+   "publicId": "skill_98c5692ae74e71e8",
+   "key": "staffmor/team-delivery-diagnosis",
+   "name": "Team delivery Diagnosis",
+   "slug": "team-delivery-diagnosis",
+   "origin": "owner-supplied-source",
+   "guideSha256": "d9e45e0f9c8de0a487716e4b2c8f74b58d832442de24bad35df323a1ab0c6e99"
+  },
+  {
+   "publicId": "skill_02dc4c90054678d0",
+   "key": "staffmor/team-email-growth",
+   "name": "Team email Growth",
+   "slug": "team-email-growth",
+   "origin": "owner-supplied-source",
+   "guideSha256": "78005f29a002155c8a359503f7ac70c3683c5a8a69e820d2bde2fa0a55fd45ce"
+  },
+  {
+   "publicId": "skill_898a005fa0d444b7",
+   "key": "staffmor/team-evidence-review",
+   "name": "Team evidence Review",
+   "slug": "team-evidence-review",
+   "origin": "owner-supplied-source",
+   "guideSha256": "46dbaca4a198cc4aee911f41af6b14786f0a0aa69252be49dd79a7dc707b8f68"
+  },
+  {
+   "publicId": "skill_82fdc2940ae1ac40",
+   "key": "staffmor/team-explore-unknowns",
+   "name": "Team explore Unknowns",
+   "slug": "team-explore-unknowns",
+   "origin": "owner-supplied-source",
+   "guideSha256": "fda0abb2364443d4f772943a3ff6647ee7cb369e75068710bca5dfd2ee8a7e9e"
+  },
+  {
+   "publicId": "skill_eb5d45356650677e",
+   "key": "staffmor/team-release-handoff",
+   "name": "Team release Handoff",
+   "slug": "team-release-handoff",
+   "origin": "owner-supplied-source",
+   "guideSha256": "a22602ab1a9678b271a6ffa98d3611475ff9cc7e9d526d6dad4d8b8d3aca5033"
+  },
+  {
+   "publicId": "skill_b509abb39dc8005d",
+   "key": "staffmor/team-seo-publishing",
+   "name": "Team seo Publishing",
+   "slug": "team-seo-publishing",
+   "origin": "owner-supplied-source",
+   "guideSha256": "abb2779dd20809b500a265bb2f957ca6849472fcafcab0c50eb7a5d5509b5008"
+  },
+  {
+   "publicId": "skill_a90aedea45f5c46b",
+   "key": "staffmor/team-write-spec",
+   "name": "Team write Spec",
+   "slug": "team-write-spec",
+   "origin": "owner-supplied-source",
+   "guideSha256": "3ed136b8cb264ed2709351da46fe5b042462c18e4fa8d903106f06f23a978c80"
   },
   {
    "publicId": "skill_3cd66cde3fdb5638",
@@ -666,6 +1050,30 @@
    "slug": "ui-finish-gate-reviewer",
    "origin": "acquired",
    "guideSha256": "8d6195e8e33febccc1914d3aa063b358acaa42b86c8ad498b06fcda220bef2e5"
+  },
+  {
+   "publicId": "skill_670ff30f1e855a42",
+   "key": "staffmor/unreal-mcp",
+   "name": "Unreal Mcp",
+   "slug": "unreal-mcp",
+   "origin": "owner-supplied-source",
+   "guideSha256": "e446e65206333f20ad96606c8fa972855040797427df6d9624b3c937b446c021"
+  },
+  {
+   "publicId": "skill_09b696f7d577eed4",
+   "key": "staffmor/unreal-skill",
+   "name": "Unreal Skill",
+   "slug": "unreal-skill",
+   "origin": "owner-supplied-source",
+   "guideSha256": "748f4fba14f5477ff02489ed5524e568a996d3d1b3503aed6057572673f9ca08"
+  },
+  {
+   "publicId": "skill_d9e528bed9a450cb",
+   "key": "heydamir/unslop",
+   "name": "Unslop",
+   "slug": "unslop",
+   "origin": "upstream-ccby-curated-method",
+   "guideSha256": "825e68e0387a8356db78e1a29240def876ef3eb502df06a0c6028a192a8fd7a3"
   },
   {
    "publicId": "skill_d1c13faa74f9ac37",
