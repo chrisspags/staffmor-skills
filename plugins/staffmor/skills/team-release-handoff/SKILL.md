@@ -65,7 +65,7 @@ Example: an approved retry fix is rebased onto a newer live parent and receives 
 
 Source: HOW_WE_WORK_V1_20261013. A hand-over carries: ONE command that runs the change end to end on the release candidate; the six fields of the current-work template with its stop condition (after how many tries or hours the seat stops and reports the blocker); the author's own planted faults, run once; and the "Shipped:" message written for Chris. Done means a saved result and a check result that can be opened, not a finished conversation.
 
-Before preparing it, run `python3 -I ~/Documents/Mara/team-memory/mem.py for handover` (TEAM_MEMORY_TOOL_20261013). When it is handed over, record it: `mem.py handover --seat <name> --job <job> --asked "<the ask>" --result "<saved paths>" --checks "<the one command and its result>" --usage "<if known>"`. A correction found afterwards, by the reviewer or by Chris, is recorded against that number with `mem.py correct --handover <n> ...`.
+Before preparing it, run `<team-memory-tool> for handover` (TEAM_MEMORY_TOOL_20261013). When it is handed over, record it: `mem.py handover --seat <name> --job <job> --asked "<the ask>" --result "<saved paths>" --checks "<the one command and its result>" --usage "<if known>"`. A correction found afterwards, by the reviewer or by Chris, is recorded against that number with `mem.py correct --handover <n> ...`.
 
 Any time of day written into a packet, post or evidence file is read off the clock (`date`) in the same step that writes it, never from memory (seen twice: October 5 and October 13; team memory key estimated-clock-stamp).
 

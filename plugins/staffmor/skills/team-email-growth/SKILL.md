@@ -96,7 +96,7 @@ Open rate 20 to 40%, click rate 2 to 5%, unsubscribes under 0.5% are common benc
 Facts from the site code and a read-only look at the admin data and Resend on 10/14/2026. Recheck before relying on any of them; file paths are in the site repository.
 
 ## Where things live
-- **Sender:** Resend, domain splashplaypodcast.com. Webhook `/.netlify/functions/resend-webhook` (handler `netlify/functions/_shared/resend-handler.js`). Resend posts tags as an object (`{"campaign": ..., "type": ...}`).
+- **Sender:** Resend, domain <your-sending-domain>. Webhook `/.netlify/functions/resend-webhook` (handler `netlify/functions/_shared/resend-handler.js`). Resend posts tags as an object (`{"campaign": ..., "type": ...}`).
 - **Data (private repo, read through the admin's `github-data?file=`):** `subscribers.json` (status lead, active or churned; tier; sports; sentFlows), `email-templates.json` (the LIVE copy), `automation-settings.json` (slate email switches, drip on/off), `email-state.json` (slate sends per day), `email-analytics.json` (per-campaign counts). Read aggregates only.
 - **Copy defaults:** `netlify/functions/_shared/onboarding-copy.json` (welcome, flows, slate copy). Live copy is `email-templates.json`; defaults reach it only through the admin's reviewed-copy action, which checks `REVIEWED_ONBOARDING_COPY_SHA256` in `admin/index.html`. Recompute that pin with the admin's own method and reproduce the old pin first.
 - **Flows:** `netlify/functions/email-drip-tick.js` (hourly). Triggers: email_subscribed (leads), subscription_started (members, guarded by onboarding admission: only subscriptions under three days old enrol), subscription_canceled (win-back). Audiences are pinned in the admin's reviewed contract; onboarding-day-7 goes to Squirt Squad only.

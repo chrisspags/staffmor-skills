@@ -1,6 +1,6 @@
 {
- "catalogVersion": "1.0.6-free-skills-directory-source",
- "count": 142,
+ "catalogVersion": "1.0.9-ibelick-extract-taste-1205",
+ "count": 147,
  "rule": "catalog entries with dispatchEligible true; held entries are never copied",
  "entries": [
   {
@@ -90,6 +90,14 @@
    "slug": "backend-architect",
    "origin": "acquired",
    "guideSha256": "b6fd482953619cb0923303f728534a151dd39cf7b471c0c001daf27a56fb24cf"
+  },
+  {
+   "publicId": "skill_100658d278feeeb9",
+   "key": "staffmor/before-it-fails",
+   "name": "Before it fails, and after",
+   "slug": "before-it-fails-and-after",
+   "origin": "first-party",
+   "guideSha256": "8e0a4846c322aa2b9dd23be5940d2d4e676fa28a1ce0f5c27aa853a041fd6df5"
   },
   {
    "publicId": "skill_cd69f3871d634db5",
@@ -532,6 +540,14 @@
    "guideSha256": "32a69f15064e18ff2d30d90689f620438c1066eafac95418fbf273617bbc3fe4"
   },
   {
+   "publicId": "skill_94c0c01030a28064",
+   "key": "ibelick/extract-taste",
+   "name": "Extract Taste",
+   "slug": "extract-taste",
+   "origin": "third-party-mit-verbatim",
+   "guideSha256": "41bee10fd54970d32efcaea976ea85583c00725678d76c9dce4102ca39008c60"
+  },
+  {
    "publicId": "skill_30b679727e7ef242",
    "key": "staffmor.customer45.family-organizer",
    "name": "Family Organizer",
@@ -908,6 +924,14 @@
    "guideSha256": "99384d483dbad43d02bcb780e3edfdb583d38cdebba49ddab9d04145b3cb1c4b"
   },
   {
+   "publicId": "skill_1ef5cbe677404a93",
+   "key": "janestreet/socratic-tutor",
+   "name": "Socratic Tutor",
+   "slug": "socratic-tutor",
+   "origin": "third-party-mit-verbatim",
+   "guideSha256": "1ff6e186926baf18c8e0772fe1d0535e5671bcbedaa70e81f261161250ab2934"
+  },
+  {
    "publicId": "skill_b8a19b8c6a0aa894",
    "key": "staffmor.customer45.software-engineer",
    "name": "Software Engineer",
@@ -977,7 +1001,7 @@
    "name": "Team email Growth",
    "slug": "team-email-growth",
    "origin": "owner-supplied-source",
-   "guideSha256": "78005f29a002155c8a359503f7ac70c3683c5a8a69e820d2bde2fa0a55fd45ce"
+   "guideSha256": "b7db84cf4676a2b8e0aaec60987ed684699c1f27e23babb5bc2dfee66d1bd33f"
   },
   {
    "publicId": "skill_898a005fa0d444b7",
@@ -985,7 +1009,7 @@
    "name": "Team evidence Review",
    "slug": "team-evidence-review",
    "origin": "owner-supplied-source",
-   "guideSha256": "46dbaca4a198cc4aee911f41af6b14786f0a0aa69252be49dd79a7dc707b8f68"
+   "guideSha256": "e3695f2b580f66ba0579f3c2390505f35330b7cfa79af806dffac82ec8efc6f3"
   },
   {
    "publicId": "skill_82fdc2940ae1ac40",
@@ -1001,7 +1025,7 @@
    "name": "Team release Handoff",
    "slug": "team-release-handoff",
    "origin": "owner-supplied-source",
-   "guideSha256": "a22602ab1a9678b271a6ffa98d3611475ff9cc7e9d526d6dad4d8b8d3aca5033"
+   "guideSha256": "f8370a0f7d860a1e2d88e9cd757436c88bc114c658008fa2160aa2b757b32bbd"
   },
   {
    "publicId": "skill_b509abb39dc8005d",
@@ -1026,6 +1050,22 @@
    "slug": "technical-writer",
    "origin": "acquired",
    "guideSha256": "4b12a97139b4e55ed7b2947c86d5e71f5703112258ba8fe24bb20772f7a08174"
+  },
+  {
+   "publicId": "skill_206b0bb4d6a86d71",
+   "key": "staffmor/test-like-a-user",
+   "name": "Test like a user",
+   "slug": "test-like-a-user",
+   "origin": "first-party",
+   "guideSha256": "f55a29fab02de39bf2f3619044b3729ca2e19486c374cbdcef44acac63034e09"
+  },
+  {
+   "publicId": "skill_5f2d470e615e6504",
+   "key": "staffmor/upgrade-screen",
+   "name": "The upgrade screen",
+   "slug": "the-upgrade-screen",
+   "origin": "first-party",
+   "guideSha256": "a42d4e98faf4429cbe51953af9d95f0012911db31eba5060e7b45341705650a7"
   },
   {
    "publicId": "skill_0c233fda2836bb5e",
@@ -1073,7 +1113,7 @@
    "name": "Unslop",
    "slug": "unslop",
    "origin": "upstream-ccby-curated-method",
-   "guideSha256": "825e68e0387a8356db78e1a29240def876ef3eb502df06a0c6028a192a8fd7a3"
+   "guideSha256": "2dfca557f2fd2b96986869a4ecb634eee19d585857b0a67c5e3a4d11b2369c60"
   },
   {
    "publicId": "skill_d1c13faa74f9ac37",

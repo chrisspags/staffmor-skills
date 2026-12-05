@@ -104,7 +104,7 @@ Added by Iris on 30 Oct 2026 to upstream commit `4652254`; the rest of the skill
 - **Never redraw or change his logos**, even when one looks like slop. Place them as supplied. Chris, 27 Oct: "DO NOT CHANGE MY LOGOS AND DRAW NEW ONES".
 - **Splash Play and Staffmor are real brands: use polish mode.** Keep every section, control, word and behaviour, and keep the palette, type and layout. Chris, 14 Oct: "the pages work as they are. just make them look really nice".
 - **Don't stop and wait after the direction.** Make the call and do the work. A visual change reaches him as one or two photos on the Staffmor approval, never in chat.
-- **On this Mac:** run the scripts with `/Users/chrismacmini/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node` (`node` is not on PATH). For the story video, put ffmpeg on PATH first: `export PATH="$HOME/Documents/Mara/video-trial/tools/node_modules/ffmpeg-static:$PATH"`.
+- **Runtime:** ensure `node` (Node 24+) and `ffmpeg` (for story video) are available on `PATH`.
 
 Vibecoded UI fails in the same predictable ways. Every surface glows, every label has an emoji, spacing is whatever the model typed that day, and the copy shouts. Unslopping fixes the craft and keeps the product. The features, content and order of sections stay. What changes is that every size, color, word and image becomes deliberate.
 
