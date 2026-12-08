@@ -1,6 +1,6 @@
 {
- "catalogVersion": "1.0.9-ibelick-extract-taste-1205",
- "count": 147,
+ "catalogVersion": "1.0.10-pstack-skills-1208",
+ "count": 150,
  "rule": "catalog entries with dispatchEligible true; held entries are never copied",
  "entries": [
   {
@@ -98,6 +98,14 @@
    "slug": "before-it-fails-and-after",
    "origin": "first-party",
    "guideSha256": "8e0a4846c322aa2b9dd23be5940d2d4e676fa28a1ce0f5c27aa853a041fd6df5"
+  },
+  {
+   "publicId": "skill_7f33484e27b993d4",
+   "key": "pstack/blast-radius",
+   "name": "Blast Radius",
+   "slug": "blast-radius",
+   "origin": "third-party-mit-verbatim",
+   "guideSha256": "af6a8d287c94e2cf657004a7c58882af86335d0796eda379861c483964786b47"
   },
   {
    "publicId": "skill_cd69f3871d634db5",
@@ -644,6 +652,14 @@
    "guideSha256": "cd2aaf6094b5cb9acf8ac5eaf4b5580ce44a5af43583059efa6e881cd1172460"
   },
   {
+   "publicId": "skill_dd0879a2f1ede7bc",
+   "key": "pstack/ketchup",
+   "name": "Ketchup",
+   "slug": "ketchup",
+   "origin": "third-party-mit-verbatim",
+   "guideSha256": "2c35feb6406c5007cf3d267cdcd12bb9489a9661f9a9cb9a5d0a572fb6b1da01"
+  },
+  {
    "publicId": "skill_7940dc291834f779",
    "key": "staffmor.customer45.knowledge-organizer",
    "name": "Knowledge Organizer",
@@ -914,6 +930,14 @@
    "slug": "shopping-and-deal-scout",
    "origin": "staffmor-first-party-reviewed-role",
    "guideSha256": "8cf27ff33363be4c25b80775cd5345fdebbfa6355a71deb44099675f3b496cfa"
+  },
+  {
+   "publicId": "skill_a01ead682da56036",
+   "key": "pstack/show-me-your-work",
+   "name": "Show Me Your Work",
+   "slug": "show-me-your-work",
+   "origin": "third-party-mit-verbatim",
+   "guideSha256": "21950d52dbf08e55bcd432d5fcaa6a38c1fa41b04791995f385e7dd66b1119f2"
   },
   {
    "publicId": "skill_d5f06717b1ca0aa1",

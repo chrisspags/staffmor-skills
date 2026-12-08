@@ -38,11 +38,13 @@ def plan(catalog):
         desc = e['purpose'].strip().rstrip('.') + '.' + (f" Use it to {jobs[0][0].lower() + jobs[0][1:]}." if jobs else '')
         desc = re.sub(r'\s+', ' ', desc)[:1000]
         rows.append({'publicId': e['publicId'], 'key': e['key'], 'name': e['name'], 'slug': slug, 'origin': e.get('origin'),
+                     'disableModelInvocation': bool(e.get('disableModelInvocation')),
                      'guideSha256': e['guideRef']['sha256'], 'description': desc, 'body': body})
     return cat, rows
 
 def render(r):
-    return f"---\nname: {r['slug']}\ndescription: {yaml_quote(r['description'])}\n---\n\n".encode() + r['body']
+    extra = 'disable-model-invocation: true\n' if r.get('disableModelInvocation') else ''
+    return f"---\nname: {r['slug']}\ndescription: {yaml_quote(r['description'])}\n{extra}---\n\n".encode() + r['body']
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__); ap.add_argument('--catalog', type=Path, default=DEFAULT_CATALOG); ap.add_argument('--check', action='store_true')

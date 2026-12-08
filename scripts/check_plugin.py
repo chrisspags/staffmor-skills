@@ -80,7 +80,7 @@ for i, entry in enumerate(mk.get('plugins') or [{}]):
     skills = sorted((base / 'skills').glob('*/SKILL.md'))
     if not skills: err(f'{tag}: no skills')
     for s in skills:
-        m = re.match(r'\A---\nname: ([^\n]+)\ndescription: ([^\n]+)\n---\n', s.read_text())
+        m = re.match(r'\A---\nname: ([^\n]+)\ndescription: ([^\n]+)\n(?:disable-model-invocation: (?:true|false)\n)?---\n', s.read_text())
         if not m or m[1].strip() != s.parent.name: err(f'skill {s.parent.name}: frontmatter name must equal folder name')
         elif len(m[2]) > 1024: err(f'skill {s.parent.name}: description over 1024 characters')
         elif len(f"{pj.get('name', '')}:{m[1].strip()}") > 64: err(f'skill {s.parent.name}: plugin:skill identity over 64 (skill_identity_too_long)')
